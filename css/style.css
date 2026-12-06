@@ -543,6 +543,27 @@ address {
   background: var(--green-deep);
 }
 
+.facebook-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: #1877f2;
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.facebook-link:hover {
+  background: #0f65d8;
+}
+
+.facebook-icon {
+  display: block;
+}
+
 .site-footer {
   background: var(--green-deep);
   color: #d7eadf;
@@ -552,6 +573,18 @@ address {
 
 .site-footer p {
   margin: 0.15rem 0;
+}
+
+.footer-facebook {
+  display: inline-block;
+  margin-top: 0.45rem;
+  color: var(--gold);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-facebook:hover {
+  text-decoration: underline;
 }
 
 .donation-overlay {

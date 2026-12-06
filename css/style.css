@@ -377,14 +377,15 @@ section {
 .wallet-card {
   border-left-width: 5px;
   border-left-style: solid;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .wallet-label {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  margin-bottom: 0.55rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
 }
 
 .wallet-logo {
@@ -398,35 +399,41 @@ section {
   font-size: 0.95rem;
 }
 
-.wallet-type {
-  margin: 0 0 0.35rem;
-  color: #e2136e;
-  font-weight: 700;
-  font-size: 0.9rem;
+.wallet-details {
+  margin: 0;
+  display: grid;
+  gap: 0.7rem;
+  padding: 0.85rem 0.95rem;
+  background: var(--white);
+  border: 1px solid rgba(226, 19, 110, 0.16);
+  border-radius: 10px;
+  flex: 1;
 }
 
-.wallet-number {
-  display: block;
-  font-size: 1.55rem;
+.wallet-field {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.wallet-details dt {
+  font-size: 0.8rem;
   font-weight: 700;
-  text-decoration: none;
+  color: #e2136e;
   letter-spacing: 0.02em;
 }
 
-.wallet-holder {
-  margin: 0.75rem 0 0;
+.wallet-details dd {
+  margin: 0;
+  font-weight: 600;
   color: var(--ink);
-  font-weight: 700;
-  font-size: 1rem;
-  line-height: 1.35;
 }
 
-.wallet-holder span {
-  display: block;
-  margin-bottom: 0.1rem;
-  color: #e2136e;
-  font-size: 0.8rem;
+.wallet-number {
+  display: inline-block;
+  font-size: 1.35rem;
   font-weight: 700;
+  text-decoration: none;
   letter-spacing: 0.02em;
 }
 

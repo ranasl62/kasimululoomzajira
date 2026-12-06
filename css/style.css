@@ -484,9 +484,6 @@ section {
   min-width: 0;
 }
 
-.bank-field-full {
-  grid-column: 1 / -1;
-}
 
 .bank-details dt {
   font-size: 0.8rem;
@@ -708,9 +705,4 @@ address {
     grid-template-columns: 1fr;
   }
 
-  .bank-field-name,
-  .bank-field-number,
-  .bank-field-full {
-    grid-column: auto;
-  }
 }

@@ -502,7 +502,10 @@ address {
 }
 
 .phones a {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
   background: var(--green);
   color: var(--white);
   text-decoration: none;
@@ -510,11 +513,15 @@ address {
   font-weight: 700;
   border-radius: 14px;
   padding: 0.9rem 1rem;
-  text-align: center;
 }
 
 .phones a:hover {
   background: var(--green-deep);
+}
+
+.call-icon {
+  display: block;
+  flex-shrink: 0;
 }
 
 .contact-email {

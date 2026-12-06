@@ -603,12 +603,6 @@ address {
   margin: 0.15rem 0;
 }
 
-.facebook-card-footer {
-  width: min(100%, 320px);
-  margin: 0.9rem auto 0;
-  background: rgba(255, 255, 255, 0.96);
-  text-align: left;
-}
 
 .donation-overlay {
   display: none;

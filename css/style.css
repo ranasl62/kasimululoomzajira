@@ -411,30 +411,40 @@ section {
 }
 
 .wallet-field {
-  display: grid;
-  gap: 0.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.4rem;
   min-width: 0;
 }
 
 .wallet-details dt {
-  font-size: 0.8rem;
+  flex: 0 0 auto;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #e2136e;
   letter-spacing: 0.02em;
 }
 
+.wallet-details dt::after {
+  content: ":";
+}
+
 .wallet-details dd {
   margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
   font-weight: 600;
   color: var(--ink);
 }
 
 .wallet-number {
-  display: inline-block;
-  font-size: 1.35rem;
+  display: inline;
+  font-size: 1.1rem;
   font-weight: 700;
   text-decoration: none;
   letter-spacing: 0.02em;
+  word-break: break-word;
 }
 
 .wallet-bkash {
@@ -510,28 +520,37 @@ section {
 }
 
 .bank-field {
-  display: grid;
-  gap: 0.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.4rem;
   min-width: 0;
 }
 
-
 .bank-details dt {
-  font-size: 0.8rem;
+  flex: 0 0 auto;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #0b5cab;
   letter-spacing: 0.02em;
 }
 
+.bank-details dt::after {
+  content: ":";
+}
+
 .bank-details dd {
   margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
   font-weight: 600;
   color: var(--ink);
   font-family: "Hind Siliguri", sans-serif;
+  word-break: break-word;
 }
 
 .bank-account {
-  font-size: 1.2rem;
+  font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: #0b5cab;

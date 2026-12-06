@@ -438,6 +438,63 @@ section {
   color: var(--ink);
 }
 
+.copyable {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  opacity: 0.72;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: opacity 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.copy-btn:hover {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.copy-btn:active {
+  transform: scale(0.94);
+}
+
+.copy-btn.is-copied {
+  opacity: 1;
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.wallet-bkash .copy-btn {
+  color: #e2136e;
+}
+
+.wallet-bkash .copy-btn.is-copied {
+  color: #e2136e;
+  border-color: #e2136e;
+}
+
+.bank-card .copy-btn {
+  color: #0b5cab;
+}
+
+.bank-card .copy-btn.is-copied {
+  color: #0b5cab;
+  border-color: #0b5cab;
+}
+
 .wallet-number {
   display: inline;
   font-size: 1.1rem;

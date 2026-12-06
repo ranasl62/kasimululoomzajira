@@ -543,29 +543,53 @@ address {
   background: var(--green-deep);
 }
 
-.facebook-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin-top: 1rem;
-  padding: 0.55rem 1rem 0.55rem 0.55rem;
-  border-radius: 999px;
-  background: #1877f2;
-  color: var(--white);
-  font-weight: 700;
-  text-decoration: none;
+.contact-aside {
+  display: grid;
+  gap: 0.7rem;
 }
 
-.facebook-link:hover {
-  background: #0f65d8;
+.facebook-card {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1rem;
+  background: linear-gradient(180deg, #f0f5ff 0%, var(--white) 100%);
+  border: 1px solid rgba(24, 119, 242, 0.22);
+  border-left: 5px solid #1877f2;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: 0 8px 20px rgba(8, 40, 20, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.facebook-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(24, 119, 242, 0.14);
 }
 
 .facebook-logo {
-  width: 28px;
-  height: 28px;
+  width: 40px;
+  height: 40px;
   display: block;
-  border-radius: 50%;
-  background: var(--white);
+  flex-shrink: 0;
+  border-radius: 10px;
+}
+
+.facebook-card-text {
+  display: grid;
+  gap: 0.1rem;
+  text-align: left;
+}
+
+.facebook-card-text strong {
+  color: #1877f2;
+  font-size: 1.05rem;
+}
+
+.facebook-card-text small {
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .site-footer {
@@ -579,25 +603,11 @@ address {
   margin: 0.15rem 0;
 }
 
-.footer-facebook {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  margin-top: 0.55rem;
-  color: var(--gold);
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.footer-facebook:hover {
-  text-decoration: underline;
-}
-
-.footer-facebook-logo {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: var(--white);
+.facebook-card-footer {
+  width: min(100%, 320px);
+  margin: 0.9rem auto 0;
+  background: rgba(255, 255, 255, 0.96);
+  text-align: left;
 }
 
 .donation-overlay {

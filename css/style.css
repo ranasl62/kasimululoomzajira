@@ -363,41 +363,85 @@ section {
   font-size: 1.15rem;
 }
 
-.donation-list-bkash {
-  border-left-color: #e2136e !important;
-  background: linear-gradient(180deg, #fff5f9 0%, var(--white) 100%);
+.wallet-card {
+  border-left-width: 5px;
+  border-left-style: solid;
 }
 
-.bkash-label {
+.wallet-label {
   display: flex;
   align-items: center;
   gap: 0.55rem;
   margin-bottom: 0.25rem;
 }
 
-.bkash-logo {
+.wallet-logo {
   width: 72px;
   height: 24px;
   flex-shrink: 0;
 }
 
-.bkash-label span {
-  color: #e2136e;
+.wallet-label span {
   font-weight: 700;
   font-size: 0.95rem;
 }
 
-.bkash-number {
+.wallet-number {
   display: block;
   font-size: 1.55rem;
   font-weight: 700;
-  color: #e2136e;
   text-decoration: none;
   letter-spacing: 0.02em;
 }
 
-.bkash-number:hover {
+.wallet-bkash {
+  border-left-color: #e2136e !important;
+  background: linear-gradient(180deg, #fff5f9 0%, var(--white) 100%);
+}
+
+.wallet-bkash .wallet-label span,
+.wallet-bkash .wallet-number {
+  color: #e2136e;
+}
+
+.wallet-bkash .wallet-number:hover {
   color: #c40f5e;
+}
+
+.wallet-nagad {
+  border-left-color: #f6921e !important;
+  background: linear-gradient(180deg, #fff8f0 0%, var(--white) 100%);
+}
+
+.wallet-nagad .wallet-label span,
+.wallet-nagad .wallet-number {
+  color: #f6921e;
+}
+
+.wallet-nagad .wallet-number:hover {
+  color: #d9780c;
+}
+
+.donation-wallets {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.1rem 0;
+}
+
+.donation-wallets .wallet-card {
+  margin: 0;
+  padding: 0.95rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-align: left;
+}
+
+.donation-wallets .wallet-bkash {
+  border-color: rgba(226, 19, 110, 0.22);
+}
+
+.donation-wallets .wallet-nagad {
+  border-color: rgba(246, 146, 30, 0.28);
 }
 
 .video-frame {
@@ -525,20 +569,6 @@ address {
 .donation-modal-body p {
   margin: 0;
   color: var(--muted);
-}
-
-.donation-bkash {
-  margin: 1.1rem 0;
-  padding: 0.95rem 1rem;
-  background: linear-gradient(180deg, #fff5f9 0%, var(--white) 100%);
-  border: 1px solid rgba(226, 19, 110, 0.22);
-  border-left: 5px solid #e2136e;
-  border-radius: 14px;
-  text-align: left;
-}
-
-.donation-bkash .bkash-number {
-  margin-top: 0.2rem;
 }
 
 .donation-note {

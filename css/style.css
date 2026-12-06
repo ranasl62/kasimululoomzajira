@@ -297,10 +297,6 @@ section {
   color: var(--muted);
 }
 
-.admission {
-  padding-top: 0.4rem;
-}
-
 .donation-list {
   list-style: none;
   margin: 1rem 0 0;

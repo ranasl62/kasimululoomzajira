@@ -376,8 +376,8 @@ section {
 }
 
 .wallet-logo {
-  width: 72px;
-  height: 24px;
+  width: 96px;
+  height: auto;
   flex-shrink: 0;
 }
 
@@ -408,20 +408,6 @@ section {
   color: #c40f5e;
 }
 
-.wallet-nagad {
-  border-left-color: #f6921e !important;
-  background: linear-gradient(180deg, #fff8f0 0%, var(--white) 100%);
-}
-
-.wallet-nagad .wallet-label span,
-.wallet-nagad .wallet-number {
-  color: #f6921e;
-}
-
-.wallet-nagad .wallet-number:hover {
-  color: #d9780c;
-}
-
 .donation-wallets {
   display: grid;
   gap: 0.7rem;
@@ -438,10 +424,6 @@ section {
 
 .donation-wallets .wallet-bkash {
   border-color: rgba(226, 19, 110, 0.22);
-}
-
-.donation-wallets .wallet-nagad {
-  border-color: rgba(246, 146, 30, 0.28);
 }
 
 .video-frame {

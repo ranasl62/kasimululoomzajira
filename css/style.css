@@ -260,31 +260,6 @@ section {
   margin-top: 0;
 }
 
-.facts {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.8rem;
-  margin: 1.4rem 0 0;
-}
-
-.facts div {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 0.85rem 1rem;
-}
-
-.facts dt {
-  font-size: 0.85rem;
-  color: var(--green);
-  font-weight: 700;
-}
-
-.facts dd {
-  margin: 0.15rem 0 0;
-  font-weight: 600;
-}
-
 .card-grid {
   list-style: none;
   margin: 0;
@@ -798,8 +773,7 @@ address {
     margin-left: auto;
   }
 
-  .card-grid,
-  .facts {
+  .card-grid {
     grid-template-columns: 1fr;
     display: grid;
   }

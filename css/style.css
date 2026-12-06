@@ -543,6 +543,24 @@ address {
   background: var(--green-deep);
 }
 
+.contact-email {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.contact-email a {
+  color: var(--green-deep);
+  font-weight: 700;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.contact-email a:hover {
+  color: var(--gold-deep);
+  text-decoration: underline;
+}
+
 .contact-aside {
   display: grid;
   gap: 0.7rem;

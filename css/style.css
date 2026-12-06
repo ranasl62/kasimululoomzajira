@@ -124,8 +124,7 @@ a {
   gap: 0.75rem;
 }
 
-.header-facebook,
-.footer-facebook-icon {
+.header-facebook {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -137,16 +136,14 @@ a {
   text-decoration: none;
 }
 
-.header-facebook img,
-.footer-facebook-icon img {
+.header-facebook img {
   width: 28px;
   height: 28px;
   display: block;
   border-radius: 50%;
 }
 
-.header-facebook:hover,
-.footer-facebook-icon:hover {
+.header-facebook:hover {
   transform: translateY(-1px);
 }
 
@@ -509,7 +506,6 @@ section {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1.5fr minmax(0, 260px);
   gap: 1.5rem;
   align-items: start;
 }
@@ -544,55 +540,18 @@ address {
   text-decoration: underline;
 }
 
-.contact-aside {
-  display: grid;
-  gap: 0.7rem;
-  justify-items: stretch;
-  max-width: 260px;
-}
-
-.facebook-card {
-  display: flex;
+.contact-facebook-line a {
+  display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
-  padding: 0.85rem 1rem;
-  background: linear-gradient(180deg, #f0f5ff 0%, var(--white) 100%);
-  border: 1px solid rgba(24, 119, 242, 0.22);
-  border-left: 5px solid #1877f2;
-  border-radius: 14px;
-  text-decoration: none;
-  color: var(--ink);
-  box-shadow: 0 8px 20px rgba(8, 40, 20, 0.06);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  gap: 0.35rem;
 }
 
-.facebook-card:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 12px 24px rgba(24, 119, 242, 0.14);
-}
-
-.facebook-logo {
-  width: 40px;
-  height: 40px;
-  display: block;
-  flex-shrink: 0;
-  border-radius: 10px;
-}
-
-.facebook-card-text {
-  display: grid;
-  gap: 0.1rem;
-  text-align: left;
-}
-
-.facebook-card-text strong {
-  color: #1877f2;
-  font-size: 1.05rem;
-}
-
-.facebook-card-text small {
-  color: var(--muted);
-  font-size: 0.9rem;
+.contact-facebook-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: inline-block;
+  vertical-align: middle;
 }
 
 .site-footer {
@@ -604,11 +563,6 @@ address {
 
 .site-footer p {
   margin: 0.15rem 0;
-}
-
-.footer-facebook-icon {
-  margin: 0.75rem auto 0;
-  background: rgba(255, 255, 255, 0.96);
 }
 
 
@@ -722,7 +676,6 @@ address {
   }
 
   .card-grid,
-  .contact-grid,
   .facts {
     grid-template-columns: 1fr;
     display: grid;

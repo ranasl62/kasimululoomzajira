@@ -476,9 +476,9 @@ section {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1.4fr 0.8fr;
+  grid-template-columns: 1.5fr minmax(0, 260px);
   gap: 1.5rem;
-  align-items: center;
+  align-items: start;
 }
 
 .founder {
@@ -499,20 +499,24 @@ address {
   padding: 0;
   display: grid;
   gap: 0.7rem;
+  width: 100%;
+  max-width: 240px;
 }
 
 .phones a {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  width: 100%;
   background: var(--green);
   color: var(--white);
   text-decoration: none;
-  font-size: 1.35rem;
+  font-size: 1.15rem;
   font-weight: 700;
+  line-height: 1;
   border-radius: 14px;
-  padding: 0.9rem 1rem;
+  padding: 0.85rem 0.95rem;
 }
 
 .phones a:hover {
@@ -522,6 +526,8 @@ address {
 .call-icon {
   display: block;
   flex-shrink: 0;
+  width: 18px;
+  height: 18px;
 }
 
 .contact-email {
@@ -545,6 +551,8 @@ address {
 .contact-aside {
   display: grid;
   gap: 0.7rem;
+  justify-items: stretch;
+  max-width: 260px;
 }
 
 .facebook-card {

@@ -426,6 +426,67 @@ section {
   border-color: rgba(226, 19, 110, 0.22);
 }
 
+.bank-card {
+  background: linear-gradient(180deg, #f3f8fc 0%, var(--white) 100%);
+  border-left-color: #0b5cab !important;
+}
+
+.bank-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
+}
+
+.bank-logo {
+  width: min(160px, 55%);
+  height: auto;
+}
+
+.bank-card-head span {
+  color: #0b5cab;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.bank-details {
+  margin: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.bank-details div {
+  display: grid;
+  gap: 0.1rem;
+  padding: 0.55rem 0.7rem;
+  background: var(--white);
+  border: 1px solid rgba(11, 92, 171, 0.14);
+  border-radius: 10px;
+}
+
+.bank-details dt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0b5cab;
+  letter-spacing: 0.02em;
+}
+
+.bank-details dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink);
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+.bank-account {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #0b5cab;
+  user-select: all;
+}
+
 .video-frame {
   background: #07140c;
   border-radius: var(--radius);

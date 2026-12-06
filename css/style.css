@@ -511,8 +511,8 @@ section {
 .bank-details {
   margin: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem 1rem;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
   padding: 0.85rem 0.95rem;
   background: var(--white);
   border: 1px solid rgba(11, 92, 171, 0.14);
@@ -520,29 +520,20 @@ section {
 }
 
 .bank-field {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 0.4rem;
+  display: grid;
+  gap: 0.1rem;
   min-width: 0;
 }
 
 .bank-details dt {
-  flex: 0 0 auto;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: #0b5cab;
   letter-spacing: 0.02em;
 }
 
-.bank-details dt::after {
-  content: ":";
-}
-
 .bank-details dd {
   margin: 0;
-  flex: 1 1 auto;
-  min-width: 0;
   font-weight: 600;
   color: var(--ink);
   font-family: "Hind Siliguri", sans-serif;
@@ -750,9 +741,4 @@ address {
   .donation-list {
     grid-template-columns: 1fr;
   }
-
-  .bank-details {
-    grid-template-columns: 1fr;
-  }
-
 }

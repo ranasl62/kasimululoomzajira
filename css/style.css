@@ -118,9 +118,42 @@ a {
   font-weight: 600;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.header-facebook,
+.footer-facebook-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 2px 8px rgba(8, 40, 20, 0.1);
+  text-decoration: none;
+}
+
+.header-facebook img,
+.footer-facebook-icon img {
+  width: 28px;
+  height: 28px;
+  display: block;
+  border-radius: 50%;
+}
+
+.header-facebook:hover,
+.footer-facebook-icon:hover {
+  transform: translateY(-1px);
+}
+
 .site-nav {
   display: flex;
   gap: 1.1rem;
+  align-items: center;
 }
 
 .site-nav a {
@@ -573,6 +606,11 @@ address {
   margin: 0.15rem 0;
 }
 
+.footer-facebook-icon {
+  margin: 0.75rem auto 0;
+  background: rgba(255, 255, 255, 0.96);
+}
+
 
 .donation-overlay {
   display: none;
@@ -677,6 +715,10 @@ address {
 
   .site-nav.open {
     display: flex;
+  }
+
+  .header-actions {
+    margin-left: auto;
   }
 
   .card-grid,

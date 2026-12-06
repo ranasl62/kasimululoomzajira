@@ -332,16 +332,23 @@ section {
   margin: 1rem 0 0;
   padding: 0;
   display: grid;
-  gap: 0.8rem;
-  max-width: 36rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+  max-width: none;
 }
 
 .donation-list li {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100%;
   background: var(--white);
   border: 1px solid var(--line);
   border-left: 5px solid var(--green);
   border-radius: 14px;
-  padding: 0.85rem 1rem;
+  padding: 1rem 1.1rem;
+  box-sizing: border-box;
 }
 
 .donation-list span {
@@ -370,13 +377,14 @@ section {
 .wallet-card {
   border-left-width: 5px;
   border-left-style: solid;
+  justify-content: center;
 }
 
 .wallet-label {
   display: flex;
   align-items: center;
   gap: 0.55rem;
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.55rem;
 }
 
 .wallet-logo {
@@ -433,6 +441,11 @@ section {
 .bank-card {
   background: linear-gradient(180deg, #f3f8fc 0%, var(--white) 100%);
   border-left-color: #0b5cab !important;
+  justify-content: flex-start;
+}
+
+.bank-card .bank-details {
+  flex: 1;
 }
 
 .bank-card-head {
@@ -679,5 +692,9 @@ address {
   .facts {
     grid-template-columns: 1fr;
     display: grid;
+  }
+
+  .donation-list {
+    grid-template-columns: 1fr;
   }
 }

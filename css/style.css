@@ -134,12 +134,13 @@ a {
 }
 
 .hero {
-  padding: 0 0 1rem;
+  padding: 1.25rem 0 1rem;
 }
 
 .hero-copy {
-  padding-top: 2rem;
+  padding-top: 1.5rem;
 }
+
 
 .eyebrow {
   margin: 0 0 0.4rem;
@@ -214,6 +215,7 @@ h2 {
 .hero-figure img {
   width: 100%;
   height: auto;
+  display: block;
 }
 
 section {

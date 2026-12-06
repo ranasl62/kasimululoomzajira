@@ -520,20 +520,29 @@ section {
 }
 
 .bank-field {
-  display: grid;
-  gap: 0.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.4rem;
   min-width: 0;
 }
 
 .bank-details dt {
-  font-size: 0.8rem;
+  flex: 0 0 auto;
+  font-size: 0.9rem;
   font-weight: 700;
   color: #0b5cab;
   letter-spacing: 0.02em;
 }
 
+.bank-details dt::after {
+  content: ":";
+}
+
 .bank-details dd {
   margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
   font-weight: 600;
   color: var(--ink);
   font-family: "Hind Siliguri", sans-serif;

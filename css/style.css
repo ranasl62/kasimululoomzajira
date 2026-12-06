@@ -363,6 +363,43 @@ section {
   font-size: 1.15rem;
 }
 
+.donation-list-bkash {
+  border-left-color: #e2136e !important;
+  background: linear-gradient(180deg, #fff5f9 0%, var(--white) 100%);
+}
+
+.bkash-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.25rem;
+}
+
+.bkash-logo {
+  width: 72px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.bkash-label span {
+  color: #e2136e;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.bkash-number {
+  display: block;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #e2136e;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.bkash-number:hover {
+  color: #c40f5e;
+}
+
 .video-frame {
   background: #07140c;
   border-radius: var(--radius);
@@ -492,28 +529,16 @@ address {
 
 .donation-bkash {
   margin: 1.1rem 0;
-  padding: 0.9rem 1rem;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-left: 5px solid var(--green);
+  padding: 0.95rem 1rem;
+  background: linear-gradient(180deg, #fff5f9 0%, var(--white) 100%);
+  border: 1px solid rgba(226, 19, 110, 0.22);
+  border-left: 5px solid #e2136e;
   border-radius: 14px;
   text-align: left;
 }
 
-.donation-bkash span {
-  display: block;
-  color: var(--green);
-  font-weight: 700;
-  font-size: 0.9rem;
-}
-
-.donation-number {
-  display: block;
-  margin-top: 0.15rem;
-  font-size: 1.55rem;
-  font-weight: 700;
-  color: var(--green-deep);
-  text-decoration: none;
+.donation-bkash .bkash-number {
+  margin-top: 0.2rem;
 }
 
 .donation-note {

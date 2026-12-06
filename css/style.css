@@ -470,16 +470,16 @@ section {
 .bank-details {
   margin: 0;
   display: grid;
-  gap: 0.65rem;
+  gap: 0.7rem;
+  padding: 0.85rem 0.95rem;
+  background: var(--white);
+  border: 1px solid rgba(11, 92, 171, 0.14);
+  border-radius: 10px;
 }
 
 .bank-details div {
   display: grid;
   gap: 0.1rem;
-  padding: 0.55rem 0.7rem;
-  background: var(--white);
-  border: 1px solid rgba(11, 92, 171, 0.14);
-  border-radius: 10px;
 }
 
 .bank-details dt {
